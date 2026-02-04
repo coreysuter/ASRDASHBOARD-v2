@@ -1,6 +1,7 @@
 
 import { fmtInt, fmtPct, fmtPctPlain, fmtGoal, safe } from "../ui/format.js";
-import { getGoalRaw } from "../state.js";
+import { fmtGoal, ... } from "../ui/format.js?v=2";
+
 
 /**
  * Group pages: one card per service category within a section (Maintenance, Fluids, Brakes, Tires).
